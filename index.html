@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Cosmects - Cosméticos Naturais</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="./logo.png" alt="New Cosmects" class="logo-img">
+            </div>
+            <!-- Botão hamburguer -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+
+            <!-- Links de navegação -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>New Cosmects</h1>
+        <p>Cosméticos 100% veganos para cuidar de você e do planeta</p>
+    </section>
+
+    <section class="container" id="produtos">
+        <h2 class="section-title">Nossos Produtos</h2>
+        <p class="section-subtitle">Formulados com ingredientes naturais e muito amor</p>
+
+        <div class="products">
+            <div class="product-card">
+                <div class="product-carousel">
+                    <button class="carousel-btn prev" data-carousel="0" data-direction="-1">‹</button>
+                    <div class="carousel-images">
+                        <div class="carousel-image active">🧴</div>
+                        <div class="carousel-image">✨</div>
+                        <div class="carousel-image">💆‍♀️</div>
+                    </div>
+                    <button class="carousel-btn next" data-carousel="0" data-direction="1">›</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-carousel="0" data-slide="0"></span>
+                        <span class="dot" data-carousel="0" data-slide="1"></span>
+                        <span class="dot" data-carousel="0" data-slide="2"></span>
+                    </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Creme Hidratante Vegano</h3>
+                    <p class="product-description">
+                        Hidratação profunda com manteiga de karité e óleo de coco. 
+                        Textura suave que deixa a pele macia e nutrida o dia todo.
+                    </p>
+                    <ul class="product-benefits">
+                        <li>100% vegano e cruelty-free</li>
+                        <li>Hidratação por 24 horas</li>
+                        <li>Sem parabenos ou sulfatos</li>
+                        <li>Fragrância natural de lavanda</li>
+                    </ul>
+                    <div class="product-price">R$ 89,90</div>
+                    <button class="btn">Comprar Agora</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-carousel">
+                    <button class="carousel-btn prev" data-carousel="1" data-direction="-1">‹</button>
+                    <div class="carousel-images">
+                        <div class="carousel-image active">💧</div>
+                        <div class="carousel-image">🌿</div>
+                        <div class="carousel-image">🧖‍♀️</div>
+                    </div>
+                    <button class="carousel-btn next" data-carousel="1" data-direction="1">›</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-carousel="1" data-slide="0"></span>
+                        <span class="dot" data-carousel="1" data-slide="1"></span>
+                        <span class="dot" data-carousel="1" data-slide="2"></span>
+                    </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Óleo Corporal Nutritivo</h3>
+                    <p class="product-description">
+                        Blend exclusivo de óleos vegetais que nutre e revitaliza a pele. 
+                        Absorção rápida sem deixar sensação oleosa.
+                    </p>
+                    <ul class="product-benefits">
+                        <li>100% vegano e natural</li>
+                        <li>Rico em vitaminas E e A</li>
+                        <li>Absorção rápida</li>
+                        <li>Aroma relaxante de camomila</li>
+                    </ul>
+                    <div class="product-price">R$ 79,90</div>
+                    <button class="btn">Comprar Agora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="sobre">
+        <div class="about-content">
+            <h2 class="section-title">Por que New Cosmects?</h2>
+            <p class="section-subtitle">Compromisso com a natureza e com você</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌱</div>
+                    <h3>100% Vegano</h3>
+                    <p>Nenhum ingrediente de origem animal em nossas fórmulas</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🐰</div>
+                    <h3>Cruelty-Free</h3>
+                    <p>Nunca testamos em animais</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">♻️</div>
+                    <h3>Sustentável</h3>
+                    <p>Embalagens recicláveis e processos eco-friendly</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <h3>Natural</h3>
+                    <p>Ingredientes botânicos de alta qualidade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h1>Redes Sociais</h1>
+    <p>
+        <a href="https://wa.me/5551999999999" target="_blank">WhatsApp</a>
+    </p>
+    <p>
+        <a href="https://www.instagram.com/new_cosmects/" target="_blank">Instagram</a>
+    </p>
+        <p>&copy; 2025 New Cosmects - Todos os direitos reservados</p>
+        <p>Beleza consciente para um mundo melhor 🌍💚</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
